@@ -1,0 +1,8 @@
+{
+  "name": "TRX Analytics",
+  "description": "Real-time TRX WinGo multi-timeframe analytics dashboard with High-Weighted statistical analysis, live TRON Mainnet block and transaction hash verification, pattern detection, and persistent historical recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
